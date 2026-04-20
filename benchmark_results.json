@@ -1,0 +1,4437 @@
+{
+  "top1_accuracy": 48.0,
+  "top3_accuracy": 67.0,
+  "total": 200,
+  "correct_top1": 96,
+  "correct_top3": 134,
+  "seeded_patients": 200,
+  "method": "keyword+seeded",
+  "timestamp": "2026-04-06T10:55:53.341822",
+  "details": [
+    {
+      "file": "Conversation_1.txt",
+      "patient_id": 104,
+      "patient_ref": "PT-1283",
+      "consultation_id": 104,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_2.txt",
+      "patient_id": 105,
+      "patient_ref": "PT-9407",
+      "consultation_id": 105,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_3.txt",
+      "patient_id": 106,
+      "patient_ref": "PT-6896",
+      "consultation_id": 106,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_4.txt",
+      "patient_id": 107,
+      "patient_ref": "PT-7058",
+      "consultation_id": 107,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_5.txt",
+      "patient_id": 108,
+      "patient_ref": "PT-5827",
+      "consultation_id": 108,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_6.txt",
+      "patient_id": 109,
+      "patient_ref": "PT-1842",
+      "consultation_id": 109,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_7.txt",
+      "patient_id": 110,
+      "patient_ref": "PT-2517",
+      "consultation_id": 110,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "nocturia",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7705,
+        0.5435,
+        0.5376
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_8.txt",
+      "patient_id": 111,
+      "patient_ref": "PT-9353",
+      "consultation_id": 111,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_9.txt",
+      "patient_id": 112,
+      "patient_ref": "PT-9561",
+      "consultation_id": 112,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Acute Bacterial Prostatitis",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.3362,
+        0.294,
+        0.2924
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_10.txt",
+      "patient_id": 113,
+      "patient_ref": "PT-7783",
+      "consultation_id": 113,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5788,
+        0.3988,
+        0.349
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_11.txt",
+      "patient_id": 114,
+      "patient_ref": "PT-4946",
+      "consultation_id": 114,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_12.txt",
+      "patient_id": 115,
+      "patient_ref": "PT-7199",
+      "consultation_id": 115,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_13.txt",
+      "patient_id": 116,
+      "patient_ref": "PT-2080",
+      "consultation_id": 116,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_14.txt",
+      "patient_id": 117,
+      "patient_ref": "PT-3898",
+      "consultation_id": 117,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_15.txt",
+      "patient_id": 118,
+      "patient_ref": "PT-9031",
+      "consultation_id": 118,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7148,
+        0.5313,
+        0.5098
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_16.txt",
+      "patient_id": 119,
+      "patient_ref": "PT-0864",
+      "consultation_id": 119,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4945,
+        0.4698,
+        0.4208
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_17.txt",
+      "patient_id": 120,
+      "patient_ref": "PT-0834",
+      "consultation_id": 120,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_18.txt",
+      "patient_id": 121,
+      "patient_ref": "PT-2787",
+      "consultation_id": 121,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_19.txt",
+      "patient_id": 122,
+      "patient_ref": "PT-0741",
+      "consultation_id": 122,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4945,
+        0.4698,
+        0.4208
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_20.txt",
+      "patient_id": 123,
+      "patient_ref": "PT-0575",
+      "consultation_id": 123,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_21.txt",
+      "patient_id": 124,
+      "patient_ref": "PT-5336",
+      "consultation_id": 124,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5788,
+        0.3988,
+        0.349
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_22.txt",
+      "patient_id": 125,
+      "patient_ref": "PT-6994",
+      "consultation_id": 125,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "chills",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6851,
+        0.635,
+        0.5816
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_23.txt",
+      "patient_id": 126,
+      "patient_ref": "PT-3274",
+      "consultation_id": 126,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_24.txt",
+      "patient_id": 127,
+      "patient_ref": "PT-2703",
+      "consultation_id": 127,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Chronic Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7734,
+        0.6717,
+        0.6525
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_25.txt",
+      "patient_id": 128,
+      "patient_ref": "PT-8321",
+      "consultation_id": 128,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_26.txt",
+      "patient_id": 129,
+      "patient_ref": "PT-9949",
+      "consultation_id": 129,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Viral Prostatitis",
+        "Prostate Abscess"
+      ],
+      "scores": [
+        0.6121,
+        0.5703,
+        0.5646
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_27.txt",
+      "patient_id": 130,
+      "patient_ref": "PT-3047",
+      "consultation_id": 130,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_28.txt",
+      "patient_id": 131,
+      "patient_ref": "PT-4054",
+      "consultation_id": 131,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_29.txt",
+      "patient_id": 132,
+      "patient_ref": "PT-5800",
+      "consultation_id": 132,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_30.txt",
+      "patient_id": 133,
+      "patient_ref": "PT-3939",
+      "consultation_id": 133,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "pelvic pain",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.6707,
+        0.6136,
+        0.5957
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_31.txt",
+      "patient_id": 134,
+      "patient_ref": "PT-9936",
+      "consultation_id": 134,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Chronic Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7734,
+        0.6717,
+        0.6525
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_32.txt",
+      "patient_id": 135,
+      "patient_ref": "PT-1164",
+      "consultation_id": 135,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_33.txt",
+      "patient_id": 136,
+      "patient_ref": "PT-2763",
+      "consultation_id": 136,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)"
+      ],
+      "scores": [
+        0.3749,
+        0.3736,
+        0.3509
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_34.txt",
+      "patient_id": 137,
+      "patient_ref": "PT-7776",
+      "consultation_id": 137,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_35.txt",
+      "patient_id": 138,
+      "patient_ref": "PT-8258",
+      "consultation_id": 138,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.5266,
+        0.4463,
+        0.4141
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_36.txt",
+      "patient_id": 139,
+      "patient_ref": "PT-4522",
+      "consultation_id": 139,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_37.txt",
+      "patient_id": 140,
+      "patient_ref": "PT-9247",
+      "consultation_id": 140,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7008,
+        0.5507,
+        0.5402
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_38.txt",
+      "patient_id": 141,
+      "patient_ref": "PT-9067",
+      "consultation_id": 141,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_39.txt",
+      "patient_id": 142,
+      "patient_ref": "PT-2315",
+      "consultation_id": 142,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_40.txt",
+      "patient_id": 143,
+      "patient_ref": "PT-4905",
+      "consultation_id": 143,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Acute Bacterial Prostatitis",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.3362,
+        0.294,
+        0.2924
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_41.txt",
+      "patient_id": 144,
+      "patient_ref": "PT-5102",
+      "consultation_id": 144,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "burning"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.2356,
+        0.1766,
+        0.1124
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_42.txt",
+      "patient_id": 145,
+      "patient_ref": "PT-5916",
+      "consultation_id": 145,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_43.txt",
+      "patient_id": 146,
+      "patient_ref": "PT-5325",
+      "consultation_id": 146,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.5266,
+        0.4463,
+        0.4141
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_44.txt",
+      "patient_id": 147,
+      "patient_ref": "PT-9700",
+      "consultation_id": 147,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_45.txt",
+      "patient_id": 148,
+      "patient_ref": "PT-3340",
+      "consultation_id": 148,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_46.txt",
+      "patient_id": 149,
+      "patient_ref": "PT-3366",
+      "consultation_id": 149,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "nocturia",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7705,
+        0.5435,
+        0.5376
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_47.txt",
+      "patient_id": 150,
+      "patient_ref": "PT-2629",
+      "consultation_id": 150,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_48.txt",
+      "patient_id": 151,
+      "patient_ref": "PT-3358",
+      "consultation_id": 151,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_49.txt",
+      "patient_id": 152,
+      "patient_ref": "PT-9176",
+      "consultation_id": 152,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_50.txt",
+      "patient_id": 153,
+      "patient_ref": "PT-7720",
+      "consultation_id": 153,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_51.txt",
+      "patient_id": 154,
+      "patient_ref": "PT-3053",
+      "consultation_id": 154,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_52.txt",
+      "patient_id": 155,
+      "patient_ref": "PT-5408",
+      "consultation_id": 155,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_53.txt",
+      "patient_id": 156,
+      "patient_ref": "PT-1923",
+      "consultation_id": 156,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_54.txt",
+      "patient_id": 157,
+      "patient_ref": "PT-3893",
+      "consultation_id": 157,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_55.txt",
+      "patient_id": 158,
+      "patient_ref": "PT-6845",
+      "consultation_id": 158,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_56.txt",
+      "patient_id": 159,
+      "patient_ref": "PT-4460",
+      "consultation_id": 159,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.6035,
+        0.5654,
+        0.5247
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_57.txt",
+      "patient_id": 160,
+      "patient_ref": "PT-1106",
+      "consultation_id": 160,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_58.txt",
+      "patient_id": 161,
+      "patient_ref": "PT-2292",
+      "consultation_id": 161,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_59.txt",
+      "patient_id": 162,
+      "patient_ref": "PT-5510",
+      "consultation_id": 162,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_60.txt",
+      "patient_id": 163,
+      "patient_ref": "PT-0064",
+      "consultation_id": 163,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_61.txt",
+      "patient_id": 164,
+      "patient_ref": "PT-4886",
+      "consultation_id": 164,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7647,
+        0.6939,
+        0.6886
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_62.txt",
+      "patient_id": 165,
+      "patient_ref": "PT-7458",
+      "consultation_id": 165,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.7022,
+        0.6336,
+        0.5765
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_63.txt",
+      "patient_id": 166,
+      "patient_ref": "PT-4340",
+      "consultation_id": 166,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.5266,
+        0.4463,
+        0.4141
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_64.txt",
+      "patient_id": 167,
+      "patient_ref": "PT-1276",
+      "consultation_id": 167,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_65.txt",
+      "patient_id": 168,
+      "patient_ref": "PT-8889",
+      "consultation_id": 168,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_66.txt",
+      "patient_id": 169,
+      "patient_ref": "PT-9627",
+      "consultation_id": 169,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_67.txt",
+      "patient_id": 170,
+      "patient_ref": "PT-0604",
+      "consultation_id": 170,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Atrophic Prostatitis"
+      ],
+      "scores": [
+        0.5781,
+        0.4231,
+        0.4096
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_68.txt",
+      "patient_id": 171,
+      "patient_ref": "PT-3919",
+      "consultation_id": 171,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.6035,
+        0.5654,
+        0.5247
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_69.txt",
+      "patient_id": 172,
+      "patient_ref": "PT-6357",
+      "consultation_id": 172,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_70.txt",
+      "patient_id": 173,
+      "patient_ref": "PT-1100",
+      "consultation_id": 173,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_71.txt",
+      "patient_id": 174,
+      "patient_ref": "PT-0440",
+      "consultation_id": 174,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_72.txt",
+      "patient_id": 175,
+      "patient_ref": "PT-8492",
+      "consultation_id": 175,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_73.txt",
+      "patient_id": 176,
+      "patient_ref": "PT-7352",
+      "consultation_id": 176,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_74.txt",
+      "patient_id": 177,
+      "patient_ref": "PT-2399",
+      "consultation_id": 177,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_75.txt",
+      "patient_id": 178,
+      "patient_ref": "PT-1120",
+      "consultation_id": 178,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5788,
+        0.3988,
+        0.349
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_76.txt",
+      "patient_id": 179,
+      "patient_ref": "PT-9841",
+      "consultation_id": 179,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.6035,
+        0.5654,
+        0.5247
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_77.txt",
+      "patient_id": 180,
+      "patient_ref": "PT-3849",
+      "consultation_id": 180,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Atrophic Prostatitis"
+      ],
+      "scores": [
+        0.5781,
+        0.4231,
+        0.4096
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_78.txt",
+      "patient_id": 181,
+      "patient_ref": "PT-6774",
+      "consultation_id": 181,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_79.txt",
+      "patient_id": 182,
+      "patient_ref": "PT-2753",
+      "consultation_id": 182,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Atrophic Prostatitis"
+      ],
+      "scores": [
+        0.5781,
+        0.4231,
+        0.4096
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_80.txt",
+      "patient_id": 183,
+      "patient_ref": "PT-9882",
+      "consultation_id": 183,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Chronic Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7734,
+        0.6717,
+        0.6525
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_81.txt",
+      "patient_id": 184,
+      "patient_ref": "PT-8327",
+      "consultation_id": 184,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "chills",
+        "burning"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6201,
+        0.5564,
+        0.4302
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_82.txt",
+      "patient_id": 185,
+      "patient_ref": "PT-1094",
+      "consultation_id": 185,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_83.txt",
+      "patient_id": 186,
+      "patient_ref": "PT-0700",
+      "consultation_id": 186,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Viral Prostatitis",
+        "Prostate Abscess"
+      ],
+      "scores": [
+        0.6121,
+        0.5703,
+        0.5646
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_84.txt",
+      "patient_id": 187,
+      "patient_ref": "PT-7712",
+      "consultation_id": 187,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_85.txt",
+      "patient_id": 188,
+      "patient_ref": "PT-8892",
+      "consultation_id": 188,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_86.txt",
+      "patient_id": 189,
+      "patient_ref": "PT-5865",
+      "consultation_id": 189,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_87.txt",
+      "patient_id": 190,
+      "patient_ref": "PT-1576",
+      "consultation_id": 190,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4945,
+        0.4698,
+        0.4208
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_88.txt",
+      "patient_id": 191,
+      "patient_ref": "PT-7061",
+      "consultation_id": 191,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_89.txt",
+      "patient_id": 192,
+      "patient_ref": "PT-5604",
+      "consultation_id": 192,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_90.txt",
+      "patient_id": 193,
+      "patient_ref": "PT-8390",
+      "consultation_id": 193,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_91.txt",
+      "patient_id": 194,
+      "patient_ref": "PT-1336",
+      "consultation_id": 194,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_92.txt",
+      "patient_id": 195,
+      "patient_ref": "PT-9673",
+      "consultation_id": 195,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_93.txt",
+      "patient_id": 196,
+      "patient_ref": "PT-6358",
+      "consultation_id": 196,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "burning"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.2356,
+        0.1766,
+        0.1124
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_94.txt",
+      "patient_id": 197,
+      "patient_ref": "PT-6289",
+      "consultation_id": 197,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_95.txt",
+      "patient_id": 198,
+      "patient_ref": "PT-5050",
+      "consultation_id": 198,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.6035,
+        0.5654,
+        0.5247
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_96.txt",
+      "patient_id": 199,
+      "patient_ref": "PT-0785",
+      "consultation_id": 199,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_97.txt",
+      "patient_id": 200,
+      "patient_ref": "PT-2604",
+      "consultation_id": 200,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_98.txt",
+      "patient_id": 201,
+      "patient_ref": "PT-2026",
+      "consultation_id": 201,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_99.txt",
+      "patient_id": 202,
+      "patient_ref": "PT-4788",
+      "consultation_id": 202,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7008,
+        0.5507,
+        0.5402
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_100.txt",
+      "patient_id": 203,
+      "patient_ref": "PT-5116",
+      "consultation_id": 203,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.701,
+        0.523,
+        0.4958
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_101.txt",
+      "patient_id": 204,
+      "patient_ref": "PT-5757",
+      "consultation_id": 204,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_102.txt",
+      "patient_id": 205,
+      "patient_ref": "PT-7157",
+      "consultation_id": 205,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Atrophic Prostatitis"
+      ],
+      "scores": [
+        0.5781,
+        0.4231,
+        0.4096
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_103.txt",
+      "patient_id": 206,
+      "patient_ref": "PT-4818",
+      "consultation_id": 206,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.6035,
+        0.5654,
+        0.5247
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_104.txt",
+      "patient_id": 207,
+      "patient_ref": "PT-8787",
+      "consultation_id": 207,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_105.txt",
+      "patient_id": 208,
+      "patient_ref": "PT-9117",
+      "consultation_id": 208,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)"
+      ],
+      "scores": [
+        0.3749,
+        0.3736,
+        0.3509
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_106.txt",
+      "patient_id": 209,
+      "patient_ref": "PT-5428",
+      "consultation_id": 209,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_107.txt",
+      "patient_id": 210,
+      "patient_ref": "PT-1399",
+      "consultation_id": 210,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_108.txt",
+      "patient_id": 211,
+      "patient_ref": "PT-5890",
+      "consultation_id": 211,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_109.txt",
+      "patient_id": 212,
+      "patient_ref": "PT-4967",
+      "consultation_id": 212,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "pelvic pain",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.6707,
+        0.6136,
+        0.5957
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_110.txt",
+      "patient_id": 213,
+      "patient_ref": "PT-2261",
+      "consultation_id": 213,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_111.txt",
+      "patient_id": 214,
+      "patient_ref": "PT-5026",
+      "consultation_id": 214,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_112.txt",
+      "patient_id": 215,
+      "patient_ref": "PT-8313",
+      "consultation_id": 215,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_113.txt",
+      "patient_id": 216,
+      "patient_ref": "PT-1151",
+      "consultation_id": 216,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_114.txt",
+      "patient_id": 217,
+      "patient_ref": "PT-2420",
+      "consultation_id": 217,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostatitis (general)",
+        "Atrophic Prostatitis"
+      ],
+      "scores": [
+        0.5779,
+        0.496,
+        0.4801
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_115.txt",
+      "patient_id": 218,
+      "patient_ref": "PT-8846",
+      "consultation_id": 218,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7647,
+        0.6939,
+        0.6886
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_116.txt",
+      "patient_id": 219,
+      "patient_ref": "PT-7989",
+      "consultation_id": 219,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_117.txt",
+      "patient_id": 220,
+      "patient_ref": "PT-0564",
+      "consultation_id": 220,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_118.txt",
+      "patient_id": 221,
+      "patient_ref": "PT-4621",
+      "consultation_id": 221,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7008,
+        0.5507,
+        0.5402
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_119.txt",
+      "patient_id": 222,
+      "patient_ref": "PT-5556",
+      "consultation_id": 222,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_120.txt",
+      "patient_id": 223,
+      "patient_ref": "PT-3772",
+      "consultation_id": 223,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)"
+      ],
+      "scores": [
+        0.3749,
+        0.3736,
+        0.3509
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_121.txt",
+      "patient_id": 224,
+      "patient_ref": "PT-5919",
+      "consultation_id": 224,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_122.txt",
+      "patient_id": 225,
+      "patient_ref": "PT-4826",
+      "consultation_id": 225,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_123.txt",
+      "patient_id": 226,
+      "patient_ref": "PT-8416",
+      "consultation_id": 226,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_124.txt",
+      "patient_id": 227,
+      "patient_ref": "PT-2060",
+      "consultation_id": 227,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.6704,
+        0.4875,
+        0.4759
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_125.txt",
+      "patient_id": 228,
+      "patient_ref": "PT-0099",
+      "consultation_id": 228,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_126.txt",
+      "patient_id": 229,
+      "patient_ref": "PT-3056",
+      "consultation_id": 229,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_127.txt",
+      "patient_id": 230,
+      "patient_ref": "PT-9087",
+      "consultation_id": 230,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_128.txt",
+      "patient_id": 231,
+      "patient_ref": "PT-9479",
+      "consultation_id": 231,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_129.txt",
+      "patient_id": 232,
+      "patient_ref": "PT-8853",
+      "consultation_id": 232,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_130.txt",
+      "patient_id": 233,
+      "patient_ref": "PT-9371",
+      "consultation_id": 233,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_131.txt",
+      "patient_id": 234,
+      "patient_ref": "PT-4138",
+      "consultation_id": 234,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Acute Bacterial Prostatitis",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.3362,
+        0.294,
+        0.2924
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_132.txt",
+      "patient_id": 235,
+      "patient_ref": "PT-5889",
+      "consultation_id": 235,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_133.txt",
+      "patient_id": 236,
+      "patient_ref": "PT-0083",
+      "consultation_id": 236,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_134.txt",
+      "patient_id": 237,
+      "patient_ref": "PT-1819",
+      "consultation_id": 237,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_135.txt",
+      "patient_id": 238,
+      "patient_ref": "PT-2991",
+      "consultation_id": 238,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess"
+      ],
+      "scores": [
+        0.292,
+        0.2896,
+        0.2678
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_136.txt",
+      "patient_id": 239,
+      "patient_ref": "PT-3052",
+      "consultation_id": 239,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.6376,
+        0.498,
+        0.4271
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_137.txt",
+      "patient_id": 240,
+      "patient_ref": "PT-0160",
+      "consultation_id": 240,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.6414,
+        0.571,
+        0.5486
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_138.txt",
+      "patient_id": 241,
+      "patient_ref": "PT-6963",
+      "consultation_id": 241,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_139.txt",
+      "patient_id": 242,
+      "patient_ref": "PT-3359",
+      "consultation_id": 242,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_140.txt",
+      "patient_id": 243,
+      "patient_ref": "PT-9619",
+      "consultation_id": 243,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Chronic Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7734,
+        0.6717,
+        0.6525
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_141.txt",
+      "patient_id": 244,
+      "patient_ref": "PT-6788",
+      "consultation_id": 244,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_142.txt",
+      "patient_id": 245,
+      "patient_ref": "PT-6294",
+      "consultation_id": 245,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Chronic Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7734,
+        0.6717,
+        0.6525
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_143.txt",
+      "patient_id": 246,
+      "patient_ref": "PT-8672",
+      "consultation_id": 246,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7647,
+        0.6939,
+        0.6886
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_144.txt",
+      "patient_id": 247,
+      "patient_ref": "PT-0129",
+      "consultation_id": 247,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_145.txt",
+      "patient_id": 248,
+      "patient_ref": "PT-1241",
+      "consultation_id": 248,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Prostatitis (general)",
+        "Chronic Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7734,
+        0.6717,
+        0.6525
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_146.txt",
+      "patient_id": 249,
+      "patient_ref": "PT-3988",
+      "consultation_id": 249,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_147.txt",
+      "patient_id": 250,
+      "patient_ref": "PT-2714",
+      "consultation_id": 250,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_148.txt",
+      "patient_id": 251,
+      "patient_ref": "PT-2429",
+      "consultation_id": 251,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_149.txt",
+      "patient_id": 252,
+      "patient_ref": "PT-1454",
+      "consultation_id": 252,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_150.txt",
+      "patient_id": 253,
+      "patient_ref": "PT-2738",
+      "consultation_id": 253,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_151.txt",
+      "patient_id": 254,
+      "patient_ref": "PT-0376",
+      "consultation_id": 254,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_152.txt",
+      "patient_id": 255,
+      "patient_ref": "PT-1947",
+      "consultation_id": 255,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_153.txt",
+      "patient_id": 256,
+      "patient_ref": "PT-4723",
+      "consultation_id": 256,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5788,
+        0.3988,
+        0.349
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_154.txt",
+      "patient_id": 257,
+      "patient_ref": "PT-2067",
+      "consultation_id": 257,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_155.txt",
+      "patient_id": 258,
+      "patient_ref": "PT-9828",
+      "consultation_id": 258,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_156.txt",
+      "patient_id": 259,
+      "patient_ref": "PT-7981",
+      "consultation_id": 259,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_157.txt",
+      "patient_id": 260,
+      "patient_ref": "PT-1848",
+      "consultation_id": 260,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pain"
+      ],
+      "predictions": [
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)"
+      ],
+      "scores": [
+        0.3749,
+        0.3736,
+        0.3509
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_158.txt",
+      "patient_id": 261,
+      "patient_ref": "PT-6175",
+      "consultation_id": 261,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_159.txt",
+      "patient_id": 262,
+      "patient_ref": "PT-5874",
+      "consultation_id": 262,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.7022,
+        0.6336,
+        0.5765
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_160.txt",
+      "patient_id": 263,
+      "patient_ref": "PT-0401",
+      "consultation_id": 263,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Atrophic Prostatitis"
+      ],
+      "scores": [
+        0.5781,
+        0.4231,
+        0.4096
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_161.txt",
+      "patient_id": 264,
+      "patient_ref": "PT-3990",
+      "consultation_id": 264,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_162.txt",
+      "patient_id": 265,
+      "patient_ref": "PT-7012",
+      "consultation_id": 265,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_163.txt",
+      "patient_id": 266,
+      "patient_ref": "PT-2014",
+      "consultation_id": 266,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_164.txt",
+      "patient_id": 267,
+      "patient_ref": "PT-3678",
+      "consultation_id": 267,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_165.txt",
+      "patient_id": 268,
+      "patient_ref": "PT-5891",
+      "consultation_id": 268,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_166.txt",
+      "patient_id": 269,
+      "patient_ref": "PT-3555",
+      "consultation_id": 269,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_167.txt",
+      "patient_id": 270,
+      "patient_ref": "PT-8223",
+      "consultation_id": 270,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_168.txt",
+      "patient_id": 271,
+      "patient_ref": "PT-4305",
+      "consultation_id": 271,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.6414,
+        0.571,
+        0.5486
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_169.txt",
+      "patient_id": 272,
+      "patient_ref": "PT-1368",
+      "consultation_id": 272,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "weight loss"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4967,
+        0.4195,
+        0.3792
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_170.txt",
+      "patient_id": 273,
+      "patient_ref": "PT-9194",
+      "consultation_id": 273,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_171.txt",
+      "patient_id": 274,
+      "patient_ref": "PT-8393",
+      "consultation_id": 274,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_172.txt",
+      "patient_id": 275,
+      "patient_ref": "PT-9890",
+      "consultation_id": 275,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.701,
+        0.523,
+        0.4958
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_173.txt",
+      "patient_id": 276,
+      "patient_ref": "PT-0544",
+      "consultation_id": 276,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_174.txt",
+      "patient_id": 277,
+      "patient_ref": "PT-6659",
+      "consultation_id": 277,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_175.txt",
+      "patient_id": 278,
+      "patient_ref": "PT-9524",
+      "consultation_id": 278,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "urgency",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Acute Bacterial Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.7148,
+        0.5313,
+        0.5098
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_176.txt",
+      "patient_id": 279,
+      "patient_ref": "PT-4845",
+      "consultation_id": 279,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "urgency"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.2199,
+        0.1665,
+        0.1645
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_177.txt",
+      "patient_id": 280,
+      "patient_ref": "PT-5327",
+      "consultation_id": 280,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.4903,
+        0.47,
+        0.3832
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_178.txt",
+      "patient_id": 281,
+      "patient_ref": "PT-8746",
+      "consultation_id": 281,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "frequent urination",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Malacoplakia of the Prostate"
+      ],
+      "scores": [
+        0.701,
+        0.523,
+        0.4958
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_179.txt",
+      "patient_id": 282,
+      "patient_ref": "PT-3804",
+      "consultation_id": 282,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6489,
+        0.635,
+        0.6205
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_180.txt",
+      "patient_id": 283,
+      "patient_ref": "PT-5020",
+      "consultation_id": 283,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Prostate Cancer",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6195,
+        0.5079,
+        0.4712
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_181.txt",
+      "patient_id": 284,
+      "patient_ref": "PT-6083",
+      "consultation_id": 284,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_182.txt",
+      "patient_id": 285,
+      "patient_ref": "PT-7307",
+      "consultation_id": 285,
+      "ground_truth": "Chronic Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Xanthogranulomatous Prostatitis",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.6387,
+        0.6227,
+        0.608
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_183.txt",
+      "patient_id": 286,
+      "patient_ref": "PT-0490",
+      "consultation_id": 286,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "burning"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.5333,
+        0.4586,
+        0.3509
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_184.txt",
+      "patient_id": 287,
+      "patient_ref": "PT-2865",
+      "consultation_id": 287,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_185.txt",
+      "patient_id": 288,
+      "patient_ref": "PT-2909",
+      "consultation_id": 288,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_186.txt",
+      "patient_id": 289,
+      "patient_ref": "PT-5185",
+      "consultation_id": 289,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Viral Prostatitis",
+        "Prostate Abscess"
+      ],
+      "scores": [
+        0.6121,
+        0.5703,
+        0.5646
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_187.txt",
+      "patient_id": 290,
+      "patient_ref": "PT-0757",
+      "consultation_id": 290,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Prostatitis (general)",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.3595,
+        0.3118,
+        0.2931
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_188.txt",
+      "patient_id": 291,
+      "patient_ref": "PT-9888",
+      "consultation_id": 291,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "burning",
+        "pain"
+      ],
+      "predictions": [
+        "Acute Bacterial Prostatitis",
+        "Prostate Abscess",
+        "Viral Prostatitis"
+      ],
+      "scores": [
+        0.4945,
+        0.4698,
+        0.4208
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_189.txt",
+      "patient_id": 292,
+      "patient_ref": "PT-1831",
+      "consultation_id": 292,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_190.txt",
+      "patient_id": 293,
+      "patient_ref": "PT-0167",
+      "consultation_id": 293,
+      "ground_truth": "Acute Prostatitis",
+      "symptoms_found": [
+        "chills",
+        "pelvic pain",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Prostatitis (general)"
+      ],
+      "scores": [
+        0.6414,
+        0.571,
+        0.5486
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_191.txt",
+      "patient_id": 294,
+      "patient_ref": "PT-6112",
+      "consultation_id": 294,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "urgency"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.5266,
+        0.4463,
+        0.4141
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_192.txt",
+      "patient_id": 295,
+      "patient_ref": "PT-9902",
+      "consultation_id": 295,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_193.txt",
+      "patient_id": 296,
+      "patient_ref": "PT-8080",
+      "consultation_id": 296,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_194.txt",
+      "patient_id": 297,
+      "patient_ref": "PT-2388",
+      "consultation_id": 297,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "weight loss",
+        "blood in urine",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Prostate Cancer",
+        "Chronic Bacterial Prostatitis",
+        "Tuberculous Prostatitis"
+      ],
+      "scores": [
+        0.6099,
+        0.5486,
+        0.5437
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_195.txt",
+      "patient_id": 298,
+      "patient_ref": "PT-8328",
+      "consultation_id": 298,
+      "ground_truth": "Asymptomatic Inflammatory Prostatitis",
+      "symptoms_found": [],
+      "predictions": [],
+      "scores": [],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_196.txt",
+      "patient_id": 299,
+      "patient_ref": "PT-3228",
+      "consultation_id": 299,
+      "ground_truth": "Prostate Cancer",
+      "symptoms_found": [
+        "blood in urine",
+        "weak urine stream",
+        "bone pain",
+        "pain"
+      ],
+      "predictions": [
+        "Fungal Prostatitis",
+        "Prostate Abscess",
+        "Prostate Cancer"
+      ],
+      "scores": [
+        0.5865,
+        0.5767,
+        0.5751
+      ],
+      "top1_correct": false,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_197.txt",
+      "patient_id": 300,
+      "patient_ref": "PT-7961",
+      "consultation_id": 300,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Prostate Calculi (Prostatic Stones)"
+      ],
+      "scores": [
+        0.6531,
+        0.6141,
+        0.5852
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    },
+    {
+      "file": "Conversation_198.txt",
+      "patient_id": 301,
+      "patient_ref": "PT-0838",
+      "consultation_id": 301,
+      "ground_truth": "Benign Prostatic Hyperplasia",
+      "symptoms_found": [
+        "nocturia",
+        "weak urine stream"
+      ],
+      "predictions": [
+        "Benign Prostatic Hyperplasia (BPH)",
+        "Atrophic Prostatitis",
+        "Fungal Prostatitis"
+      ],
+      "scores": [
+        0.6376,
+        0.498,
+        0.4271
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_199.txt",
+      "patient_id": 302,
+      "patient_ref": "PT-4744",
+      "consultation_id": 302,
+      "ground_truth": "Chronic Pelvic Pain Syndrome",
+      "symptoms_found": [
+        "pelvic pain",
+        "urgency",
+        "pain"
+      ],
+      "predictions": [
+        "Chronic Pelvic Pain Syndrome (Chronic Prostatitis, non-bacterial)",
+        "Viral Prostatitis",
+        "Xanthogranulomatous Prostatitis"
+      ],
+      "scores": [
+        0.6801,
+        0.6109,
+        0.5929
+      ],
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "file": "Conversation_200.txt",
+      "patient_id": 303,
+      "patient_ref": "PT-3048",
+      "consultation_id": 303,
+      "ground_truth": "Tuberculous Prostatitis",
+      "symptoms_found": [
+        "fever",
+        "pelvic pain",
+        "weight loss",
+        "pain"
+      ],
+      "predictions": [
+        "Viral Prostatitis",
+        "Chronic Bacterial Prostatitis",
+        "Acute Bacterial Prostatitis"
+      ],
+      "scores": [
+        0.7754,
+        0.6885,
+        0.6853
+      ],
+      "top1_correct": false,
+      "top3_correct": false
+    }
+  ]
+}
